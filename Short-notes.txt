@@ -1,1 +1,47 @@
+a. String Data Type
 
+A string is a data type used to store text or a sequence of characters. Strings are usually enclosed in quotation marks (" " or ' ').
+
+Examples:
+
+let name = "John";
+let message = 'Hello World';
+
+Three methods used with strings:
+
+toUpperCase() – Converts all characters to uppercase.
+
+"hello".toUpperCase(); // "HELLO"
+
+toLowerCase() – Converts all characters to lowercase.
+
+"HELLO".toLowerCase(); // "hello"
+
+substring() – Extracts part of a string.
+
+"JavaScript".substring(0, 4); // "Java"
+b. Number Data Type
+
+A number is a data type used to store numeric values, including integers and decimal numbers.
+
+Examples:
+
+let age = 25;
+let price = 99.99;
+
+Three methods used with numbers:
+
+toFixed() – Formats a number to a specified number of decimal places.
+
+let num = 12.3456;
+num.toFixed(2); // "12.35"
+
+toString() – Converts a number to a string.
+
+let num = 123;
+num.toString(); // "123"
+
+valueOf() – Returns the primitive value of a number.
+
+let num = 100;
+num.valueOf()
